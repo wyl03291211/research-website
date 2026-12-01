@@ -7,9 +7,9 @@
   <title>HiMoDex · Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation</title>
   <link rel="preload" as="image" href="assets/hero-overview-dark.png" fetchpriority="high">
   <link rel="stylesheet" href="hero.css">
-  <link rel="stylesheet" href="styles.css?v=demo-online">
-  <script src="content.js?v=demo-online" defer></script>
-  <script src="app.js?v=demo-online" defer></script>
+  <link rel="stylesheet" href="styles.css?v=demo-trials">
+  <script src="content.js?v=demo-baseline-plug" defer></script>
+  <script src="app.js?v=demo-trials" defer></script>
 </head>
 <body>
   <main class="entrance" id="top">
@@ -32,7 +32,7 @@
             <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg>Code
           </button>
           <a class="resource resource--video" href="#experiments">
-            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>Experiments
+            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>Demo
           </a>
         </div>
       </div>
@@ -51,9 +51,9 @@
       <a class="nav-brand" href="#top" data-project-name>HiMoDex</a>
       <div class="nav-links">
         <a href="#abstract">Abstract</a>
+        <a href="#experiments">Demo</a>
         <a href="#method">Method</a>
         <a href="#results">Results</a>
-        <a href="#experiments">Experiments</a>
         <a href="#citation">Citation</a>
       </div>
       <a class="nav-top" href="#top" aria-label="Back to top">↑</a>
@@ -72,7 +72,18 @@
           </figure>
         </div>
       </section>
+    </div>
 
+    <section id="experiments" class="experiments">
+      <div class="experiment-inner">
+        <div class="section-heading"><h2>Demo</h2></div>
+        <nav id="demo-nav" class="demo-nav" aria-label="Demo sections"></nav>
+        <div id="video-gallery" class="video-gallery"></div>
+        <noscript><p>Enable JavaScript to play the demo videos.</p></noscript>
+      </div>
+    </section>
+
+    <div class="paper-content">
       <section id="method" class="paper-section method-section">
         <div class="section-heading"><h2>Method</h2></div>
         <figure class="paper-figure method-figure" data-figure="method">
@@ -85,78 +96,14 @@
 
       <section id="results" class="paper-section">
         <div class="section-heading"><h2>Quantitative results</h2></div>
-        <article class="result-panel" aria-labelledby="benchmark-title">
-          <header class="result-panel-header">
-            <h3 id="benchmark-title">Real-world task success</h3>
-            <div id="benchmark-modes" class="result-switch" role="group" aria-label="Input modalities"></div>
-          </header>
-          <div id="benchmark-view">
-            <div class="benchmark-summary" id="benchmark-summary"></div>
-            <div class="benchmark-key">
-              <p class="result-chart-caption" id="benchmark-caption"></p>
-              <ul id="benchmark-legend" class="benchmark-legend" aria-label="Methods"></ul>
-            </div>
-            <p class="benchmark-scroll-hint">Scroll to see all tasks.</p>
-            <div class="benchmark-scroll" role="region" aria-label="Task success rate chart" tabindex="0">
-              <div class="benchmark-plot">
-                <ul class="benchmark-axis" aria-hidden="true">
-                  <li>100%</li><li>75%</li><li>50%</li><li>25%</li><li>0%</li>
-                </ul>
-                <div class="benchmark-guides" aria-hidden="true">
-                  <span></span><span></span><span></span><span></span><span></span>
-                </div>
-                <ul id="benchmark-chart" class="benchmark-groups"></ul>
-              </div>
-            </div>
-          </div>
-          <p class="result-note" id="benchmark-tighten"></p>
-          <details class="result-details">
-            <summary>View all success rates</summary>
-            <p class="result-note">30 trials per task and configuration.</p>
-            <div id="benchmark-table" class="result-table-scroll" role="region" aria-label="Benchmark success rates" tabindex="0"></div>
-          </details>
-          <details class="result-details">
-            <summary>View model parameter counts</summary>
-            <div id="parameter-table" class="result-table-scroll" role="region" aria-label="Model parameter counts" tabindex="0"></div>
-            <p class="result-note">&#8224; HiMoDex Stage 2, excluding offline UMT5.</p>
-          </details>
-        </article>
-        <article class="result-panel" aria-labelledby="ablation-title">
-          <header class="result-panel-header">
-            <h3 id="ablation-title">Ablation studies</h3>
-          </header>
-          <div class="ablation-toolbar">
-            <div id="ablation-groups" class="result-switch ablation-tabs" role="group" aria-label="Ablation categories"></div>
-            <label class="ablation-scope" for="ablation-task">Task <select id="ablation-task" aria-controls="ablation-view"></select></label>
-          </div>
-          <div id="ablation-view" class="ablation-layout">
-            <div class="ablation-chart">
-              <h4 id="ablation-metric"></h4>
-              <ul class="result-bars" id="ablation-bars"></ul>
-            </div>
-            <div class="ablation-context" id="ablation-context" hidden></div>
-          </div>
-          <p class="result-note" id="ablation-tighten"></p>
-          <details class="result-details">
-            <summary>View all ablation success rates</summary>
-            <p class="result-note">10 trials per task and configuration in an independent evaluation.</p>
-            <div id="ablation-table" class="result-table-scroll" role="region" aria-label="Ablation success rates" tabindex="0"></div>
-          </details>
-        </article>
-        <noscript><p>Enable JavaScript to explore the quantitative results.</p></noscript>
+        <figure class="paper-figure" data-figure="results">
+          <button class="figure-image" type="button" aria-label="Enlarge main results figure" aria-haspopup="dialog">
+            <img loading="lazy" decoding="async" alt="">
+            <span class="figure-enlarge-hint" aria-hidden="true">&#8599;</span>
+          </button>
+        </figure>
       </section>
-    </div>
 
-    <section id="experiments" class="experiments">
-      <div class="experiment-inner">
-        <div class="section-heading"><h2>Experiments</h2></div>
-        <nav id="demo-nav" class="demo-nav" aria-label="Demo sections"></nav>
-        <div id="video-gallery" class="video-gallery"></div>
-        <noscript><p>Enable JavaScript to play the demo videos.</p></noscript>
-      </div>
-    </section>
-
-    <div class="paper-content">
       <section id="citation" class="paper-section citation-section">
         <div class="section-heading"><h2>Citation</h2></div>
         <div class="citation-header"><span>BibTeX</span><button id="copy-citation" type="button">Copy citation</button></div>
