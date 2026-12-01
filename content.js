@@ -68,7 +68,7 @@ window.RESEARCH = {
       {"id":"task-2","name":"Wipe Whiteboard"},
       {"id":"task-3","name":"Insert Plug"},
       {"id":"task-4","name":"Scrub Pan"},
-      {"id":"task-5","name":"Tighten Screw₁"}
+      {"id":"task-5","name":"Tighten Screw¹"}
     ],
     // Each media stem identifies the MP4 and WebP poster under assets/demo/.
     "groups": [
