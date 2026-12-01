@@ -81,7 +81,7 @@ window.RESEARCH = {
           {"task":"task-1","media":"himodex-pack-conveyor-box","caption":"Trial 2"},
           {"task":"task-2","media":"himodex-wipe-whiteboard","caption":"Straight line"},
           {"task":"task-2","media":"himodex-wipe-whiteboard-robot-mark","caption":"Robot mark"},
-          {"task":"task-3","media":"himodex-insert-plug-seven-trials","caption":"Seven successful trials","featured":true},
+          {"task":"task-3","media":"himodex-insert-plug-seven-trials","caption":"7 consecutive successful trials","featured":true},
           {"task":"task-4","media":"himodex-scrub-pan","caption":"Button view"},
           {"task":"task-4","media":"himodex-scrub-pan-wide","caption":"Wide view"},
           {"task":"task-5","media":"himodex-tighten-screw-wide","caption":"Side view"},
